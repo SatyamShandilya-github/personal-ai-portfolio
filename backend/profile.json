@@ -1,0 +1,150 @@
+
+{
+  "name": "Satyam Shandilya",
+  "headline": "AI/ML and Data Science Enthusiast",
+  "profile": "B.Tech Computer Science and Engineering (AI & ML) student at KIIT University with hands-on experience in Python, data analysis, machine learning, and Natural Language Processing. Experienced in developing predictive models, performing exploratory data analysis, and building AI-assisted applications. Currently expanding knowledge in deep learning and Generative AI with a strong interest in applied artificial intelligence and data science.",
+  "education": [
+    {
+      "degree": "B.Tech in Computer Science and Engineering (AI & ML)",
+      "institution": "KIIT University",
+      "location": "Bhubaneswar",
+      "start_year": 2024,
+      "end_year": 2028
+    },
+    {
+      "degree": "Senior Secondary Education (Class 12)",
+      "institution": "Asha Modern School",
+      "completion_year": 2024
+    }
+  ],
+  "skills": {
+    "programming": [
+      "Python",
+      "Java",
+      "C"
+    ],
+    "data_science": [
+      "Pandas",
+      "NumPy",
+      "Data Cleaning",
+      "Exploratory Data Analysis",
+      "Data Visualization",
+      "Matplotlib",
+      "Seaborn"
+    ],
+    "machine_learning": [
+      "Scikit-Learn",
+      "Classification",
+      "Regression",
+      "Clustering",
+      "Model Evaluation"
+    ],
+    "natural_language_processing": [
+      "TF-IDF",
+      "Text Preprocessing",
+      "Sentiment Analysis"
+    ],
+    "tools": [
+      "Jupyter Notebook",
+      "Google Colab",
+      "VS Code",
+      "Git",
+      "GitHub",
+      "Streamlit",
+      "Anaconda",
+      "PyTorch"
+    ]
+  },
+  "projects": [
+    {
+      "name": "Student Placement Prediction & Analytics System",
+      "technologies": [
+        "Python",
+        "Pandas",
+        "NumPy",
+        "Scikit-Learn",
+        "Streamlit"
+      ],
+      "description": "A machine learning application that predicts student placement outcomes using academic and skill-related features.",
+      "contributions": [
+        "Performed data preprocessing and exploratory data analysis.",
+        "Applied feature engineering, model training, and evaluation.",
+        "Built an interactive Streamlit interface for student information and placement predictions."
+      ]
+    },
+    {
+      "name": "Awaz Do – AI-Assisted Civic Issue Reporting Platform",
+      "technologies": [
+        "AI-Assisted Application",
+        "Web Development"
+      ],
+      "description": "A platform that enables users to report local civic issues and identify the appropriate authority for their complaint.",
+      "contributions": [
+        "Integrated AI-assisted recommendations.",
+        "Implemented automated complaint drafting.",
+        "Designed the solution to improve complaint communication and accessibility."
+      ],
+      "type": "Hackathon Project"
+    },
+    {
+      "name": "SentimentAI – Movie Review Sentiment Analysis",
+      "technologies": [
+        "Python",
+        "Pandas",
+        "NumPy",
+        "Scikit-Learn",
+        "TF-IDF",
+        "NLP",
+        "Streamlit",
+        "Logistic Regression"
+      ],
+      "description": "A machine learning application that classifies IMDB movie reviews as positive or negative using Natural Language Processing.",
+      "contributions": [
+        "Implemented TF-IDF feature extraction with unigrams and bigrams.",
+        "Trained a Logistic Regression classifier.",
+        "Built a Streamlit interface providing sentiment predictions, confidence scores, and sentiment probabilities."
+      ]
+    },
+    {
+      "name": "Exploratory Data Analysis Project",
+      "technologies": [
+        "Python",
+        "Pandas",
+        "NumPy",
+        "Matplotlib",
+        "Seaborn"
+      ],
+      "description": "A data analysis project focused on cleaning, exploring, and visualizing structured datasets.",
+      "contributions": [
+        "Cleaned and analyzed datasets using Pandas and NumPy.",
+        "Identified trends, patterns, distributions, and relationships between features.",
+        "Created visualizations to communicate data-driven findings and insights."
+      ]
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Advanced Python Programming",
+      "issuer": "AI Adventures Academy",
+      "year": 2026
+    },
+    {
+      "name": "AI / ML & Machine Learning",
+      "issuer": "Digital Byte Solutions",
+      "date": "June 2026"
+    }
+  ],
+  "career_interests": [
+    "Artificial Intelligence",
+    "Machine Learning",
+    "Data Science",
+    "Generative AI",
+    "Deep Learning",
+    "Natural Language Processing"
+  ],
+ "social_links": {
+  "github": "https://github.com/SatyamShandilya-github",
+  "linkedin": "https://www.linkedin.com/in/satyam-shandilya-172768400/",
+  "leetcode": "https://leetcode.com/u/Satyam8191/"
+}
+}
